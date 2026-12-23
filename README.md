@@ -12,7 +12,8 @@ steps and shi
 
 so first we get beaker
 
-```git clone https://github.com/Ankledev/beaker
+```
+git clone https://github.com/Ankledev/beaker
 cd beaker
 make
 make install
@@ -22,7 +23,8 @@ _________________
 
 now we do omnisearch
 
-```git clone https://Ankledev/omnisearch
+```
+git clone https://Ankledev/omnisearch
 cd omnisearch
 make
 make install <init>
