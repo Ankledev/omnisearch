@@ -1,29 +1,40 @@
-# FULL DISCLOSURE THIS IS NOT MY WORK, THIS IS A MIRROR INCASE OF ANYTHING BAD HAPPENING!!!
+FULL DISCLOSURE
 
-uhh so this like depends on things
+THIS IS NOT MY WORK. THIS IS A MIRROR IN CASE ANYTHING BAD HAPPENS TO THE ORIGINAL REPOSITORY.
 
-- libxml2
-- libcurl
-- beaker
-- alpine bluds need shadow
+Dependencies
 
+Before installing, make sure you have the following dependencies:
 
-steps and shi 
+libxml2
+libcurl
+beaker
 
-so first we get beaker
+Alpine Linux users: You will also need shadow.
+
+Installation
+1. Install Beaker
+
+Clone the Beaker repository, enter its directory, and build/install it:
+
+bash
 git clone https://github.com/Ankledev/beaker
 cd beaker
 make
 make install
 
-_________________
+2. Install Omnisearch
 
-now we do omnisearch
+Clone the Omnisearch repository, enter its directory, and build/install it:
 
-git clone https://Ankledev/omnisearch
+bash
+git clone https://github.com/Ankledev/omnisearch
 cd omnisearch
 make
-make install <init>
+make install
 
+Done!
 
-your done bro.
+That's it! You're finished.
+
+Reminder: This repository is maintained as a mirror/backup. All original work and credit belong to the original author.
