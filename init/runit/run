@@ -1,0 +1,4 @@
+#!/bin/sh
+exec 2>&1
+cd /etc/omnisearch/
+exec chpst -u omnisearch:omnisearch /usr/bin/omnisearch
